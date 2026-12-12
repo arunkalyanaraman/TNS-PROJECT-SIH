@@ -1,0 +1,16 @@
+id,type,question,expected_answer,expected_source
+1,factual,What was the world's first tidal power station and when did it open?,"The Rance Tidal Power Station in Brittany, France, opened in 1966 and was the world's first tidal power station.",Tidal power
+2,factual,How do tidal stream generators produce electricity?,"Tidal stream generators use the kinetic energy of moving water to power turbines, in a similar way to wind turbines.",Tidal power
+3,factual,What is the Betz limit?,"The Betz limit, shown by Albert Betz in 1919, says an ideal wind machine can capture no more than 16/27 (about 59%) of the wind's kinetic energy.",Wind power
+4,factual,What is the typical capacity factor of wind installations?,Estimates of the capacity factors for wind installations are in the range of 35% to 44%.,Wind power
+5,factual,How do solar panels convert sunlight into electricity?,Solar panels use the photovoltaic effect to convert light into an electric current.,Solar power
+6,factual,How does concentrated solar power work?,"Concentrated solar power systems use lenses or mirrors and solar tracking systems to focus a large area of sunlight onto a small area, producing heat that drives a generator.",Solar power
+7,factual,What is a run-of-the-river hydroelectric station?,"A run-of-the-river station has small or no reservoir capacity, so only the water coming from upstream is available for generation at that moment.",Hydroelectricity
+8,factual,Where and when was the first geothermal power generator tested?,"Prince Piero Ginori Conti tested the first geothermal power generator on 4 July 1904 at the Larderello steam field in Italy; it lit four light bulbs.",Geothermal energy
+9,factual,What is traditional biomass?,"Traditional biomass is the combustion of wood, charcoal, agricultural residues or animal dung for cooking or heating in open fires or inefficient stoves, as is common in low-income countries.",Bioenergy
+10,factual,What are first-generation biofuels made from?,"First-generation biofuels are made from food crops grown on arable land, such as sugarcane and maize, whose sugars are fermented to produce bioethanol.",Bioenergy
+11,factual,How does compressed-air energy storage work?,"It uses surplus energy to compress air, stores it in an underground reservoir such as a salt dome, and later uses it to generate electricity.",Energy storage
+12,factual,What are the most widely used types of renewable energy?,"The most widely used renewable energy types are solar energy, wind power, bioenergy/biomass and hydropower.",Renewable energy
+13,multi-doc,Why does wind power need energy storage?,"Wind power is variable, so it needs energy storage such as pumped hydro, batteries or other dispatchable sources to provide a reliable electricity supply.",Wind power|Energy storage|Renewable energy
+14,multi-doc,How is pumped-storage hydroelectricity used to store energy?,"Water is pumped to a higher reservoir when demand is low and released through turbines to generate electricity when demand is high.",Energy storage|Hydroelectricity
+15,out-of-scope,Who won the 2018 FIFA World Cup?,I don't know based on the provided documents.,NONE
